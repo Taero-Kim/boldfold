@@ -6,6 +6,8 @@
 
 # boldfold
 
+[한국어](README.ko.md)
+
 **Think bigger. Build less. Prove more.**
 
 boldfold is a Claude Code plugin with one skill. Before the agent builds anything beyond a trivial edit, the skill has it read the relevant files and check whether something smaller or already existing meets the need. If it finds evidence it can cite by file and line, it stops and gives you that evidence, one recommendation and one question. Otherwise it builds what you asked, without ceremony.
