@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "boldfold",
+  "description": "Single-plugin marketplace for boldfold.",
+  "owner": {
+    "name": "Taero-Kim",
+    "url": "https://github.com/Taero-Kim"
+  },
+  "plugins": [
+    {
+      "name": "boldfold",
+      "source": "./",
+      "description": "Think bigger. Build less. Prove more. Checks the files for a smaller or existing option before building; stops with evidence and one question only when it finds one.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Taero-Kim",
+        "url": "https://github.com/Taero-Kim"
+      },
+      "homepage": "https://github.com/Taero-Kim/boldfold",
+      "repository": "https://github.com/Taero-Kim/boldfold",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "boldfold",
+  "version": "0.1.0",
+  "description": "Think bigger. Build less. Prove more. Before building anything beyond a trivial edit, read the files and check whether a smaller or existing option meets the need; with citable evidence, stop and present it with one recommendation and one question; otherwise build what was asked.",
+  "author": {
+    "name": "Taero-Kim",
+    "url": "https://github.com/Taero-Kim"
+  },
+  "homepage": "https://github.com/Taero-Kim/boldfold",
+  "repository": "https://github.com/Taero-Kim/boldfold",
+  "license": "MIT",
+  "keywords": ["skill", "planning", "scope", "evidence"]
+}
